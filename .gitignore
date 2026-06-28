@@ -1,0 +1,36 @@
+# --- local editor state -----------------------------------------------------
+# content.db is regenerated from js/config.js on first run, so it doesn't
+# need to be tracked. js/config.js is the committed source of truth.
+content.db
+content.db-journal
+content.db-wal
+
+# --- build output -----------------------------------------------------------
+# Created by the Publish button. Never commit the generated export.
+exports/
+
+# --- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- editors / IDEs ---------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- OS cruft ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- local design mockups (reference only, not part of the site) ------------
+# Top-level images in assets/ are design screenshots. Published video
+# thumbnails live in assets/thumbs/ and ARE tracked.
+/assets/*.png
+/assets/*.PNG
+/assets/*.jpg
+/assets/*.jpeg

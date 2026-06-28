@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About // Eternal Boot Loops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="about">
+  <div id="site-header"></div>
+
+  <main class="wrap">
+    <div class="cols">
+      <!-- LEFT COLUMN -->
+      <div>
+        <section class="panel">
+          <div class="panel-head"><span class="label">who</span></div>
+          <div class="panel-body about-text">
+            <p class="name">jacob lambert <span class="accent">// tinkerer</span></p>
+            <p id="about-who"></p>
+            <p id="about-who-extra"></p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head green"><span class="label">how i work</span></div>
+          <div class="panel-body">
+            <ul class="bullets" id="about-how"></ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div>
+        <section class="panel">
+          <div class="panel-head magenta"><span class="label">signals</span></div>
+          <div class="panel-body">
+            <span class="signal">site: <span id="about-site"></span></span>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head"><span class="label" style="color:var(--green)">manifest</span></div>
+          <div class="panel-body">
+            <div class="kv" id="about-manifest"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/editor.js"></script>
+  <script>
+    document.getElementById("about-who").textContent = SITE.about.who;
+    document.getElementById("about-who-extra").textContent = SITE.about.whoExtra;
+    document.getElementById("about-how").innerHTML =
+      SITE.about.howIWork.map((x) => `<li>${x}</li>`).join("");
+    document.getElementById("about-site").textContent = SITE.domain.toUpperCase();
+    document.getElementById("about-manifest").innerHTML =
+      Object.entries(SITE.about.manifest)
+        .map(([k, v]) => `<span class="k">${k}:</span><span class="v">${v}</span>`)
+        .join("");
+  </script>
+</body>
+</html>

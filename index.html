@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eternal Boot Loops // jacob lambert</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="panel hero">
+      <div class="panel-head">
+        <span class="label">hero // 0x00</span>
+        <span class="meta">session: visitor</span>
+      </div>
+      <div class="panel-body">
+        <h1>jacob lambert <span class="sep">//</span> <span class="accent">eternal boot loops</span></h1>
+        <div class="term" id="hero-term"></div>
+        <p class="bio" id="hero-bio"></p>
+      </div>
+    </section>
+
+    <!-- FEATURED APPS -->
+    <section class="panel">
+      <div class="panel-head">
+        <span class="label">featured apps</span>
+        <a class="more" href="projects.html">[ all projects &rarr; ]</a>
+      </div>
+      <div class="panel-body">
+        <div class="grid" id="projects-mount"></div>
+      </div>
+    </section>
+
+    <!-- RECENT TRANSMISSIONS -->
+    <section class="panel">
+      <div class="panel-head magenta">
+        <span class="label">recent transmissions</span>
+        <a class="more" href="videos.html">[ all videos &rarr; ]</a>
+      </div>
+      <div class="panel-body">
+        <div class="grid gap" id="videos-mount"></div>
+      </div>
+    </section>
+
+    <!-- RECENT THOUGHTS -->
+    <section class="panel">
+      <div class="panel-head green">
+        <span class="label">recent thoughts</span>
+        <a class="more" href="thoughts.html">[ all thoughts &rarr; ]</a>
+      </div>
+      <div class="panel-body" id="thoughts-mount"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/editor.js"></script>
+</body>
+</html>
